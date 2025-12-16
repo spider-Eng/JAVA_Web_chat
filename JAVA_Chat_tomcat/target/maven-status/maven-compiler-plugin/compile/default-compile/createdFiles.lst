@@ -1,0 +1,5 @@
+com\chat\handler\ChatWebSocketHandler.class
+com\chat\servlet\LoginServlet.class
+com\chat\entity\ChatMessage.class
+com\chat\entity\User.class
+com\chat\util\DatabaseUtil.class
